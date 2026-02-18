@@ -1,0 +1,3 @@
+Static visualizations display a fixed view of data and are useful for reports and presentations. Interactive visualizations allow users to explore the data dynamically by filtering, zooming, or hovering over values.
+Dashboards are powerful tools for real-time data exploration because they allow decision-makers to monitor trends, compare metrics, and drill into specific categories instantly. They improve efficiency by centralizing multiple views in one place.
+Interactive tools like Plotly and Dash improve professional data communication by making insights more engaging and accessible. Instead of presenting raw numbers, professionals can allow stakeholders to explore the data themselves, leading to better understanding and more informed decision-making.
